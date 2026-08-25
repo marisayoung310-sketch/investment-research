@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "investment-research": {
+      "command": "node",
+      "args": ["${pluginRoot}/scripts/mcp-server.mjs"]
+    }
+  }
+}

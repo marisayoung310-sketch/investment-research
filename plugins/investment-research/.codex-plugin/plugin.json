@@ -1,0 +1,28 @@
+{
+  "name": "investment-research",
+  "version": "0.1.0",
+  "description": "Primary-source investment research for mainland China, Hong Kong, and US stocks and ETFs.",
+  "author": {
+    "name": "marisayoung310-sketch",
+    "url": "https://github.com/marisayoung310-sketch"
+  },
+  "homepage": "https://github.com/marisayoung310-sketch/investment-research",
+  "repository": "https://github.com/marisayoung310-sketch/investment-research",
+  "license": "MIT",
+  "keywords": ["investment", "stocks", "etf", "hong-kong", "china", "primary-sources"],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Investment Research",
+    "shortDescription": "Primary-source CN, HK, and US investment research.",
+    "longDescription": "Research stocks, ETFs, portfolios, official filings, central-bank releases, and macro events with source provenance and bilingual output.",
+    "developerName": "marisayoung310-sketch",
+    "category": "Productivity",
+    "capabilities": ["Read"],
+    "defaultPrompt": [
+      "Check my watchlist for important official disclosures.",
+      "Research HK:0700 using primary sources.",
+      "Build today's Fed and market brief."
+    ]
+  }
+}

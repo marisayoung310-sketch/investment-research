@@ -1,0 +1,12 @@
+{
+  "name": "investment-research-marketplace",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "sources": "node plugins/investment-research/scripts/invest.mjs sources"
+  },
+  "engines": { "node": ">=20" },
+  "license": "MIT"
+}

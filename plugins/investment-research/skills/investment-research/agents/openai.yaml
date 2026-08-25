@@ -1,0 +1,4 @@
+interface:
+  display_name: "Investment Research"
+  short_description: "Research CN, HK, and US investments from primary sources"
+  default_prompt: "Research my selected stock or portfolio using primary official sources and clearly separate facts from analysis."
